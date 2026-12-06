@@ -16,8 +16,9 @@ function dayLength(sunrise: Date | null, sunset: Date | null) {
   if (!sunrise || !sunset) return "—";
   let ms = sunset.getTime() - sunrise.getTime();
   if (ms < 0) ms += 86400000;
-  const h = Math.floor(ms / 3600000);
-  const m = Math.round((ms % 3600000) / 60000);
+  const totalMinutes = Math.round(ms / 60000);
+  const h = Math.floor(totalMinutes / 60);
+  const m = totalMinutes % 60;
   return `${h}h ${m}m`;
 }
 
