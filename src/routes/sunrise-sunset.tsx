@@ -6,7 +6,7 @@ import { PageHeader, PageSection, SiteLayout } from "@/components/wc/site-layout
 import { SunTimes } from "@/components/wc/sun-times";
 import { CITIES } from "@/lib/timezones";
 
-const TITLE = "Sunrise & Sunset Times — Daylight Hours by City";
+const TITLE = "Sunrise & Sunset Times: Daylight Hours by City";
 const DESCRIPTION =
   "Today's sunrise, sunset and total daylight hours for cities around the world, calculated from each location's latitude and longitude.";
 

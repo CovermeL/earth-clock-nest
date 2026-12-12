@@ -7,7 +7,7 @@ import { PageHeader, PageSection, SiteLayout } from "@/components/wc/site-layout
 import { WorldClockGrid } from "@/components/wc/world-clock-grid";
 import { CITIES } from "@/lib/timezones";
 
-const TITLE = "Daylight Saving Time — Dates, Rules & Current Status";
+const TITLE = "Daylight Saving Time: Dates, Rules & Current Status";
 const DESCRIPTION =
   "How daylight saving time works, which regions observe it, when clocks change and which major cities are on summer time right now.";
 

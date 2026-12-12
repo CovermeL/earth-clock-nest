@@ -8,7 +8,7 @@ import { PageHeader, PageSection, SiteLayout } from "@/components/wc/site-layout
 import { WorldClockGrid } from "@/components/wc/world-clock-grid";
 import { CITIES, type City } from "@/lib/timezones";
 
-const TITLE = "World Clocks — Live Local Times in Major Cities";
+const TITLE = "World Clocks: Live Local Times in Major Cities";
 const DESCRIPTION =
   "Live local times for major cities worldwide, with UTC offsets and daylight saving applied automatically. Search any city to see its current time.";
 

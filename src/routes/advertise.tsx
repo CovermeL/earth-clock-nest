@@ -3,7 +3,7 @@ import { PageHeader, PageSection, SiteLayout } from "@/components/wc/site-layout
 import { FOUNDING_PACKAGES } from "@/lib/advertising";
 import { subPageSeo } from "@/lib/seo";
 
-const TITLE = "Advertise with Earthclock.fyi — Founding Sponsor Opportunities";
+const TITLE = "Advertise with Earthclock.fyi: Founding Sponsor Opportunities";
 const DESCRIPTION =
   "Explore introductory 30-day Founding Sponsor placements on Earthclock.fyi, a global time utility for local times and time zone tools.";
 

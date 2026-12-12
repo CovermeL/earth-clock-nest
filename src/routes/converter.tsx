@@ -6,7 +6,7 @@ import { PageHeader, PageSection, SiteLayout } from "@/components/wc/site-layout
 import { TimeConverter } from "@/components/wc/time-converter";
 import { PopularCities } from "@/components/wc/popular-cities";
 
-const TITLE = "Time Zone Converter — Compare Times Between Cities";
+const TITLE = "Time Zone Converter: Compare Times Between Cities";
 const DESCRIPTION =
   "Convert a time from one city to another instantly. See the matching local time, the hour difference and daylight saving adjustments.";
 
